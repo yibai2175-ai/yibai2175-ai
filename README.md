@@ -5,16 +5,16 @@
 We help engineering teams migrate retired **Custom GPT Actions** and personal **Gemini Gems** into 2026-compliant **OAuth 2.1 (PKCE `S256` + RFC 9728) Streamable HTTP MCP Servers**, and build zero-TeXLive **SymPy-verified physics animations**, **deterministic LaTeX linters**, and **60fps interactive browser labs**.
 
 - **Workbench:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app
-- **Interactive STEM Lab `v5.0` (18 Models):** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab
+- **Interactive STEM Lab `v5.5` (20 Models):** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab
 - **1080p Showcase:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase
 - **Order Claim & License Vault:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/claim
-- **58-Route GEO Hub & 13 Free Tools:** [yibai2175-ai.github.io/tools/](https://yibai2175-ai.github.io/tools/) | [JP Tools (`/jp/tools/`)](https://yibai2175-ai.github.io/jp/tools/) | [Guides Hub](https://yibai2175-ai.github.io/guides/) | [`/llms.txt`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/llms.txt)
+- **66-Route GEO Hub & 15 Free Tools:** [yibai2175-ai.github.io/tools/](https://yibai2175-ai.github.io/tools/) | [JP Tools (`/jp/tools/`)](https://yibai2175-ai.github.io/jp/tools/) | [Guides Hub](https://yibai2175-ai.github.io/guides/) | [`/llms.txt`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/llms.txt)
 - **Storefront:** [yibai4.gumroad.com](https://yibai4.gumroad.com)
 - **Contact:** `yibai2175@gmail.com`
 
 ---
 
-## Live Public Remote MCP Server (`v1.9.0` — Zero API Key)
+## Live Public Remote MCP Server (`v2.0.0` — Zero API Key)
 
 Connect directly via Streamable HTTP at **`https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/mcp`**:
 
@@ -22,7 +22,7 @@ Connect directly via Streamable HTTP at **`https://actionbridge-mcp-hf3mflzhvq-d
 claude mcp add --transport http actionbridge https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/mcp
 ```
 
-Exposes **8 deterministic read-only tools**:
+Exposes **9 deterministic read-only tools**:
 
 | Tool | Purpose |
 | :--- | :--- |
@@ -31,6 +31,7 @@ Exposes **8 deterministic read-only tools**:
 | `audit_rfc9728_config` | Validate RFC 9728 Protected Resource Metadata, `WWW-Authenticate` & PKCE `S256` setup |
 | `audit_mcp_tool_security` | 10-check MCP tool-poisoning, hidden HTML/base64, SSRF, secret & `dry_run` security scanner |
 | `audit_mcp_token_budget` | 8-check MCP schema token-bloat, pagination, depth & multi-server overload auditor |
+| `diagnose_mcp_client_config` | 9-check Claude Desktop / Cursor / Claude Code `.mcp.json` validator & SSE/secret auditor |
 | `audit_physics_latex` | Deterministic 9-check 3-state (`VERIFIED` / `REFUTED` / `UNDECIDED`) LaTeX equation referee |
 | `autofix_physics_latex` | One-click deterministic LaTeX repair for differentials, delimiters, labels & constants |
 | `generate_mcp_migration_plan` | Step-by-step OAuth 2.1 + RFC 9728 remote MCP migration roadmap |
@@ -39,13 +40,14 @@ RFC 9728 metadata: https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/.well-known/
 
 ---
 
-## 12 Open-Source MIT Repositories
+## 14 Open-Source MIT Repositories
 
 | Repository | Stack | What It Does |
 | :--- | :--- | :--- |
-| [`actionbridge-mcp`](https://github.com/yibai2175-ai/actionbridge-mcp) | Node 22 / Express | Live 8-tool `/mcp` server (`v1.9.0`), BYOK portal workbench & 9-check OpenAPI linter |
+| [`actionbridge-mcp`](https://github.com/yibai2175-ai/actionbridge-mcp) | Node 22 / Express | Live 9-tool `/mcp` server (`v2.0.0`), BYOK portal workbench & 9-check OpenAPI linter |
 | [`mcp-security-audit`](https://github.com/yibai2175-ai/mcp-security-audit) | Node 22 / Action | 10-check MCP tool-poisoning, SSRF, static secret & `.mcp.json` audit CLI (`v1.0.0`) |
 | [`mcp-token-budget-guard`](https://github.com/yibai2175-ai/mcp-token-budget-guard) | Node 22 / Action | 8-check MCP schema token-budget, pagination & multi-server bloat CLI (`v1.0.0`) |
+| [`mcp-client-config-doctor`](https://github.com/yibai2175-ai/mcp-client-config-doctor) | Node 22 / Action | 9-check Claude Desktop / Cursor / `.mcp.json` validator & `--fix` auto-repair (`v1.0.0`) |
 | [`openapi-to-mcp-ts`](https://github.com/yibai2175-ai/openapi-to-mcp-ts) | Node 22 / TS / Action | Zero-dependency OpenAPI 3.0/3.1 JSON/YAML to `tools.json`, Zod schemas & `/mcp` handler (`v1.0.0`) |
 | [`custom-gpt-to-skill-md`](https://github.com/yibai2175-ai/custom-gpt-to-skill-md) | Node 22 CLI | Convert Custom GPT exports & Gemini Gems into `SKILL.md`, `CLAUDE.md`, Cursor `.mdc` & `.mcp.json` |
 | [`mcp-rfc9728-probe`](https://github.com/yibai2175-ai/mcp-rfc9728-probe) | Node 22 / Action | Probe remote MCP endpoints for RFC 9728 metadata, `401 WWW-Authenticate`, PKCE `S256` & CORS |
@@ -53,12 +55,13 @@ RFC 9728 metadata: https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/.well-known/
 | [`physics-latex-referee`](https://github.com/yibai2175-ai/physics-latex-referee) | Node 22 / Action | Deterministic 9-check 3-state physics LaTeX linter, auto-fixer CLI & GitHub Action |
 | [`sympy-physics-verifier`](https://github.com/yibai2175-ai/sympy-physics-verifier) | Python / SymPy / Action | Symbolic verifier for SI dims, 1D SSH winding, Lindblad CPTP & Mohr/Euler buckling (`v1.0.0`) |
 | [`stem-animation-qa-cli`](https://github.com/yibai2175-ai/stem-animation-qa-cli) | Python / Action | 5-module QA CLI for LaTeX mathtext, 16:9/9:16 safe zones, audio dBFS & glyph coverage (`v1.0.0`) |
+| [`arxiv-latex-preflight`](https://github.com/yibai2175-ai/arxiv-latex-preflight) | Python / Action | 10-check arXiv LaTeX submission preflight linter & GitHub Action (`v1.0.0`) |
 | [`python-stem-physics-animations`](https://github.com/yibai2175-ai/python-stem-physics-animations) | Python / NumPy / SymPy | Parametric pure-Python physics & math visual animations (zero TeXLive, `v1.3.0`) |
 | [`visual-algorithms-python`](https://github.com/yibai2175-ai/visual-algorithms-python) | Python / NumPy | 8x8 2D DCT, Fourier epicycles, double-slit wave interference & quantum phasors (`v1.2.0`) |
 
 ---
 
-## Interactive STEM Lab `v5.0` (18 Models, 60fps Canvas)
+## Interactive STEM Lab `v5.5` (20 Models, 60fps Canvas)
 
 Open **[`/lab`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab)** in any browser (zero install, **Dark Cinema** & **Lecture Paper** themes, `?model=&theme=` deep links, **1920x1080 PNG** & **5s WebM** export):
 
@@ -80,10 +83,12 @@ Open **[`/lab`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab)** in any b
 16. **Coupled Harmonic Oscillators, Normal Modes & Beats** (`?model=coupled_oscillators`)
 17. **1D Yee-Grid FDTD Maxwell EM Wave & Dielectric Slab** (`?model=maxwell_em_wave`)
 18. **Quantum Harmonic Oscillator Eigenstates & Coherent State** (`?model=quantum_harmonic_oscillator`)
+19. **2D Lamb-Oseen Vortex Dipole & Co-Rotating Merger** (`?model=navier_stokes_vortex`)
+20. **1D Unitary Split-Step Quantum Tunneling Barrier** (`?model=schrodinger_tunneling`)
 
 ---
 
-## 13 Free Zero-Backend Browser Tools
+## 15 Free Zero-Backend Browser Tools
 
 Available in English at **[`/tools/`](https://yibai2175-ai.github.io/tools/)** and Japanese at **[`/jp/tools/`](https://yibai2175-ai.github.io/jp/tools/)** (100% client-side, zero uploads):
 
@@ -92,6 +97,8 @@ Available in English at **[`/tools/`](https://yibai2175-ai.github.io/tools/)** a
 | [MCP Security Scanner](https://yibai2175-ai.github.io/tools/mcp-security-scanner/) | 10-check tool-poisoning, hidden HTML/base64, SSRF, secret & `dry_run` auditor |
 | [MCP Token Budget Calculator](https://yibai2175-ai.github.io/tools/mcp-token-budget-calculator/) | 8-check schema token-bloat calculator, savings % & JSON report exporter |
 | [Fresnel & QHO Calculator](https://yibai2175-ai.github.io/tools/fresnel-and-qho-calculator/) | Snell/Brewster/TIR Fresnel plot + Hermite-Gaussian & coherent state visualizer |
+| [MCP Config Doctor](https://yibai2175-ai.github.io/tools/mcp-config-doctor/) | 9-check `.mcp.json` / Cursor / Claude Desktop validator & 1-click Auto-Fixer |
+| [arXiv Preflight Checker](https://yibai2175-ai.github.io/tools/arxiv-preflight-checker/) | 10-check arXiv `.tex` submission preflight linter & safe patch preview |
 | [LaTeX Physics Template Generator](https://yibai2175-ai.github.io/tools/latex-physics-template-generator/) | `100/100 VERIFIED` APS/PRB, mechanics, EM & AP/IB `.tex` starter generator |
 | [OpenAPI to MCP & Zod Previewer](https://yibai2175-ai.github.io/tools/openapi-to-mcp-preview/) | `tools/list` JSON, safety hints, `dry_run` guard & TypeScript Zod schemas |
 | [OAuth 2.1 PKCE `S256` Generator](https://yibai2175-ai.github.io/tools/oauth21-pkce-s256-generator/) | Web Crypto SHA-256 `code_verifier`, `code_challenge`, `state`, auth URL & RFC 9728 JSON |
@@ -121,7 +128,7 @@ Preview everything at **[`/showcase`](https://actionbridge-mcp-hf3mflzhvq-de.a.r
 | 8 | **Pack 03 `v2.0` — Visual Algorithms & Quantum Wave Suite** (7 pure-NumPy scenes) | **`$14` w/ `ALGO14`** (reg. `$19`) | [Get Pack 03 v2.0](https://yibai4.gumroad.com/l/nvhfdx) |
 | 9 | **Pack 04 `v2.0` — AP/IB/Olympiad Math & Physics Kit** (6 Spring 2027 `.tex` workbooks + PDFs) | **`$14` w/ `CALC14`** (reg. `$19`) | [Get Pack 04 v2.0](https://yibai4.gumroad.com/l/evgdqu) |
 | 10 | **Pack 05 `v2.0` — Dual-Theme Motion PPTX Pack** (2 decks, 232 native F5 animations) | **`$9` w/ `DECK9`** (reg. `$15`) | [Get Pack 05 v2.0](https://yibai4.gumroad.com/l/gngmvv) |
-| 11 | **Free Python STEM & OAuth 2.1 MCP Starter Pack `v3.0`** (6-Scene Colab + linters + promo codes) | **`$0+`** (Pay what you want) | [Get Free Pack v3.0](https://yibai4.gumroad.com/l/adsbb) |
+| 11 | **Free Python STEM & OAuth 2.1 MCP Starter Pack `v4.0`** (8-Scene Colab + MCP audits + promo codes) | **`$0+`** (Pay what you want) | [Get Free Pack v4.0](https://yibai4.gumroad.com/l/adsbb) |
 | 12 | **48h Custom Equation-Driven STEM Animation** (SymPy-verified 1080p reel, `16:9` / `9:16`) | **`$79`** (15s) / **`$149`** (30-45s) | [Commission Reel](https://yibai4.gumroad.com/l/kodakm) |
 
 ---
