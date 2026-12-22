@@ -21,6 +21,15 @@ We help engineering teams migrate retired **Custom GPT Actions** and personal **
 
 ---
 
+## Live Playground, 40-Server 2026 Benchmark & Free Middleware Generator
+
+- **Live MCP Playground (12 Tools, Zero Key):** [actionbridge-mcp-hf3mflzhvq-de.a.run.app/playground](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/playground) — run JSON-RPC 2.0 `initialize`, `tools/list`, and all 12 read-only audit tools directly in the browser (`7/7` RFC 9728 PASS).
+- **40-Server 2026 MCP Compliance Benchmark:** [yibai2175-ai.github.io/reports/mcp-2026-compliance-benchmark/](https://yibai2175-ai.github.io/reports/mcp-2026-compliance-benchmark/) — empirical live probe across **40 remote MCP servers** (28 OAuth, 12 public; **`182/286` PASS = `63.6%`**, **`3/40` perfect `7/7`**: `ActionBridge MCP`, `WorkOS`, `Firecrawl`; **`85.0%`** (`34/40`) missing `Mcp-Session-Id` expose header, **`57.5%`** (`23/40`) failing `OPTIONS` preflight, **`55.0%`** (`22/40`) failing `/mcp/` trailing-slash safety; **`23.7%`** saveable token bloat across the 10-public-server subset, mean `66.2/100`, median `72.0/100`).
+- **Free CORS / HTTP 308 / RFC 9728 Middleware Generator:** [yibai2175-ai.github.io/tools/mcp-cors-308-middleware-generator/](https://yibai2175-ai.github.io/tools/mcp-cors-308-middleware-generator/) — copy-paste Express (Node 22), Cloudflare Worker, and FastAPI/Starlette fixes.
+- **Verified Gumroad Offerings:** [Pack 06 — Production MCP & OAuth 2.1 Server Kit](https://yibai4.gumroad.com/l/wzhtph) · [48h MCP Migration Sprint](https://yibai4.gumroad.com/l/tzjabr) · [All-Access Mega-Bundle](https://yibai4.gumroad.com/l/hrtmnw)
+
+---
+
 ## Verified Visual Previews & Case Studies
 
 | Pillar | Visual Preview | Bilingual Buyer Case Study |
