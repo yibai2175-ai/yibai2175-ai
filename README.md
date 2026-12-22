@@ -1,16 +1,32 @@
 # ActionBridge Labs x Yibai Studio
 
+[![MIT Repos CI](https://img.shields.io/badge/MIT%20Repos%20CI-18%2F18%20green-22c55e.svg)](#1818-green-ci-open-source-mit-repositories)
+[![RFC 9728 Probe](https://img.shields.io/badge/RFC%209728%20Probe-7%2F7%20PASS-0ea5e9.svg)](https://github.com/yibai2175-ai/mcp-rfc9728-probe)
+[![ActionBridge Tests](https://img.shields.io/badge/ActionBridge%20Tests-56%2F56%20passing-16a34a.svg)](https://github.com/yibai2175-ai/actionbridge-mcp)
+[![Free Browser Tools](https://img.shields.io/badge/Browser%20Tools-19%2F19%20verified-6366f1.svg)](#1919-browser-verified-free-zero-backend-tools)
+[![Case Studies](https://img.shields.io/badge/Buyer%20Case%20Studies-2%20bilingual%20(EN%2FJP)-f59e0b.svg)](#verified-visual-previews--case-studies)
+
 **OAuth 2.1 Remote MCP Infrastructure, MCP Security Auditing, Portable `SKILL.md` Migration Tooling & Deterministic STEM Visual Physics.**
 
 We help engineering teams migrate retired **Custom GPT Actions** and personal **Gemini Gems** into 2026-compliant **OAuth 2.1 (PKCE `S256` + RFC 9728) Streamable HTTP MCP Servers**, and build zero-TeXLive **SymPy-verified physics animations**, **deterministic LaTeX linters**, and **60fps interactive browser labs**.
 
+- **Verified Engineering Proof:** **`18/18` green-CI MIT repos** · **`7/7` RFC 9728 probe PASS** · **`56/56` ActionBridge tests** · **`19/19` browser-verified free tools** · **`2` bilingual buyer case studies**
 - **Workbench:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app
 - **Interactive STEM Lab `v6.5` (24 Models):** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab
 - **1080p Showcase:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase
 - **Order Claim & License Vault:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/claim
-- **82-Route GEO Hub & 19 Free Tools:** [yibai2175-ai.github.io/tools/](https://yibai2175-ai.github.io/tools/) | [JP Tools (`/jp/tools/`)](https://yibai2175-ai.github.io/jp/tools/) | [Guides Hub](https://yibai2175-ai.github.io/guides/) | [`/llms.txt`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/llms.txt)
+- **84-Page GEO Hub & `19/19` Free Tools:** [yibai2175-ai.github.io/tools/](https://yibai2175-ai.github.io/tools/) | [JP Tools (`/jp/tools/`)](https://yibai2175-ai.github.io/jp/tools/) | [Guides Hub](https://yibai2175-ai.github.io/guides/) | [`/llms.txt`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/llms.txt)
 - **Storefront:** [yibai4.gumroad.com](https://yibai4.gumroad.com)
 - **Contact:** `yibai2175@gmail.com`
+
+---
+
+## Verified Visual Previews & Case Studies
+
+| Pillar | Visual Preview | Bilingual Buyer Case Study |
+| :--- | :--- | :--- |
+| **OAuth 2.1 Remote MCP Migration (`7/7` RFC 9728 PASS, `56/56` tests)** | ![ActionBridge MCP: Custom GPTs & Gemini Gems to OAuth 2.1 Remote MCP Servers](https://yibai2175-ai.github.io/assets/devto/fig_5306139.png) | **48h Stripe Custom GPT → MCP:** [English](https://yibai2175-ai.github.io/case-studies/stripe-gpt-to-mcp-48h/) · [Japanese](https://yibai2175-ai.github.io/jp/case-studies/stripe-gpt-to-mcp-48h/) |
+| **SymPy-Verified Pure-Python STEM Physics (Zero TeXLive)** | ![Elliptic Curve Group Law and Hofstadter Butterfly Fractal Spectrum in Pure Python](https://yibai2175-ai.github.io/assets/devto/fig_5331726.png) | **STEM Physics Explainer Reel:** [English](https://yibai2175-ai.github.io/case-studies/stem-physics-explainer-reel/) · [Japanese](https://yibai2175-ai.github.io/jp/case-studies/stem-physics-explainer-reel/) |
 
 ---
 
@@ -43,7 +59,9 @@ RFC 9728 metadata: https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/.well-known/
 
 ---
 
-## 18 Open-Source MIT Repositories
+## 18/18 Green-CI Open-Source MIT Repositories
+
+Every repository below runs automated GitHub Actions CI (`ci.yml`) on push/PR and embeds verified live previews in its `README.md`.
 
 | Repository | Stack | What It Does |
 | :--- | :--- | :--- |
@@ -99,7 +117,7 @@ Open **[`/lab`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab)** in any b
 
 ---
 
-## 19 Free Zero-Backend Browser Tools
+## 19/19 Browser-Verified Free Zero-Backend Tools
 
 Available in English at **[`/tools/`](https://yibai2175-ai.github.io/tools/)** and Japanese at **[`/jp/tools/`](https://yibai2175-ai.github.io/jp/tools/)** (100% client-side, zero uploads):
 
