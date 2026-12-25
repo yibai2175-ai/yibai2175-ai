@@ -17,6 +17,7 @@ We help engineering teams migrate retired **Custom GPT Actions** and personal **
 - **1080p Showcase:** [actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase)
 - **Self-Serve Order Claim & License Vault:** [actionbridge-mcp-hf3mflzhvq-de.a.run.app/claim](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/claim)
 - **Free Tools & Reports Hub:** [EN `/tools/`](https://yibai2175-ai.github.io/tools/) · [&#26085;&#26412;&#35486; `/jp/tools/`](https://yibai2175-ai.github.io/jp/tools/) · [52-Server Benchmark](https://yibai2175-ai.github.io/reports/mcp-2026-compliance-benchmark/) · [Glama MCP Connector (`TDQS 4.2/5.0`)](https://glama.ai/mcp/connectors/io.github.yibai2175-ai/actionbridge-mcp) · [`/llms.txt`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/llms.txt)
+- **Verified MCP Directories:** [TensorBlock](https://tensorblock.co/mcp/servers/github-yibai2175-ai-actionbridge-mcp-7c28866c) · [Serverdex](https://serverdex.io/server/io-github-yibai2175-ai-actionbridge-mcp) · [M8ven Trust Index (`mcp-token-budget-guard`)](https://trym8ven.com/mcp/yibai2175-ai/mcp-token-budget-guard)
 - **Storefront:** [yibai4.gumroad.com](https://yibai4.gumroad.com) · **Contact:** `yibai2175@gmail.com`
 
 ---
@@ -64,7 +65,7 @@ Live read-only audit across **52 production remote MCP servers** (`40` OAuth RFC
 claude mcp add --transport http actionbridge https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/mcp
 ```
 
-RFC 9728 metadata: https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/.well-known/oauth-protected-resource · Glama: [Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.yibai2175-ai/actionbridge-mcp)
+RFC 9728 metadata: https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/.well-known/oauth-protected-resource · Directories: [Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.yibai2175-ai/actionbridge-mcp) · [TensorBlock](https://tensorblock.co/mcp/servers/github-yibai2175-ai-actionbridge-mcp-7c28866c) · [Serverdex](https://serverdex.io/server/io-github-yibai2175-ai-actionbridge-mcp)
 
 | Tool | Purpose |
 | :--- | :--- |
@@ -105,7 +106,7 @@ All **18** repositories pass automated GitHub Actions CI (`ci.yml`). All **14/14
 | [`visual-algorithms-python`](https://github.com/yibai2175-ai/visual-algorithms-python) | Python / NumPy | Teasers | 8x8 2D DCT, RANDU lattice artifacts, Fourier epicycles, double-slit & thin-lens bokeh |
 | [`mcp-rfc9728-probe`](https://github.com/yibai2175-ai/mcp-rfc9728-probe) | Node 22 / Action | Yes | 10-check RFC 9728, `401 WWW-Authenticate`, PKCE `S256`, CORS & trailing-slash probe CLI (+ `HTTPS_DOWNGRADE_REDIRECT` & `BROWSER_ORIGIN_BLOCKED` advisories) |
 | [`mcp-security-audit`](https://github.com/yibai2175-ai/mcp-security-audit) | Node 22 / Action | Yes | 10-check MCP tool-poisoning, SSRF, static secret & `.mcp.json` audit CLI (+ `BURIED_NORMATIVE_CONSTRAINT` advisory) |
-| [`mcp-token-budget-guard`](https://github.com/yibai2175-ai/mcp-token-budget-guard) | Node 22 / Action | Yes | 8-check MCP schema token-budget, pagination & multi-server bloat CLI (+ `BURIED_NORMATIVE_CONSTRAINT` check) |
+| [`mcp-token-budget-guard`](https://github.com/yibai2175-ai/mcp-token-budget-guard) | Node 22 / Action | Yes | 8-check MCP schema token-budget, pagination & multi-server bloat CLI (+ `BURIED_NORMATIVE_CONSTRAINT` check, [M8ven Trust Index](https://trym8ven.com/mcp/yibai2175-ai/mcp-token-budget-guard)) |
 | [`mcp-schema-diff`](https://github.com/yibai2175-ai/mcp-schema-diff) | Node 22 / Action | Yes | Zero-dep MCP `tools/list` breaking-change & prompt-injection drift CI guard (+ `NEW_BURIED_NORMATIVE_CONSTRAINT` regression detector) |
 | [`mcp-client-config-doctor`](https://github.com/yibai2175-ai/mcp-client-config-doctor) | Node 22 / Action | Yes | 9-check Claude Desktop / Cursor / `.mcp.json` validator & `--fix` auto-repair (+ `TRAILING_SLASH_REMOTE_URL` & `NON_LOOPBACK_HTTP_REMOTE_URL` advisories) |
 | [`mcp-server-benchmark`](https://github.com/yibai2175-ai/mcp-server-benchmark) | Node 22 / Action | Yes | Streamable HTTP MCP latency (`p50/p95/p99`), payload tokens & SLA CLI (+ `HTTPS_DOWNGRADE_REDIRECT`, `BROWSER_ORIGIN_BLOCKED` & `BURIED_NORMATIVE_CONSTRAINT` advisories) |
