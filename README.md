@@ -54,7 +54,7 @@ Live read-only audit across **52 production remote MCP servers** (`40` OAuth RFC
 
 | Pillar | Visual Preview | Bilingual Buyer Case Study |
 | :--- | :--- | :--- |
-| **OAuth 2.1 Remote MCP Migration (`7/7` RFC 9728 PASS, `459` tests, `00070-zs4`)** | ![ActionBridge MCP: Custom GPTs & Gemini Gems to OAuth 2.1 Remote MCP Servers](https://yibai2175-ai.github.io/assets/devto/fig_5306139.png) | **48h Stripe Custom GPT -> MCP:** [EN](https://yibai2175-ai.github.io/case-studies/stripe-gpt-to-mcp-48h/) · [&#26085;&#26412;&#35486;](https://yibai2175-ai.github.io/jp/case-studies/stripe-gpt-to-mcp-48h/) |
+| **OAuth 2.1 Remote MCP Migration (`7/7` RFC 9728 PASS, `479` tests, `00071-nc2`)** | ![ActionBridge MCP: Custom GPTs & Gemini Gems to OAuth 2.1 Remote MCP Servers](https://yibai2175-ai.github.io/assets/devto/fig_5306139.png) | **48h Stripe Custom GPT -> MCP:** [EN](https://yibai2175-ai.github.io/case-studies/stripe-gpt-to-mcp-48h/) · [&#26085;&#26412;&#35486;](https://yibai2175-ai.github.io/jp/case-studies/stripe-gpt-to-mcp-48h/) |
 | **SymPy-Verified Pure-Python STEM Physics (Zero TeXLive)** | ![Elliptic Curve Group Law and Hofstadter Butterfly Fractal Spectrum in Pure Python](https://yibai2175-ai.github.io/assets/devto/fig_5331726.png) | **STEM Physics Explainer Reel:** [EN](https://yibai2175-ai.github.io/case-studies/stem-physics-explainer-reel/) · [&#26085;&#26412;&#35486;](https://yibai2175-ai.github.io/jp/case-studies/stem-physics-explainer-reel/) |
 
 ---
